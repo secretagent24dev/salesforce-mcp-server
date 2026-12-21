@@ -1,0 +1,26 @@
+{
+  "name": "salesforce-mcp-server",
+  "version": "1.0.0",
+  "description": "A small, governed MCP server that lets Claude read Salesforce data: object allowlist, no raw SOQL, writes off by default.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "homepage": "https://secretagent24.com",
+  "bin": { "salesforce-mcp-server": "dist/index.js" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --import tsx --test test/*.test.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.9.0"
+  }
+}
