@@ -2,6 +2,8 @@
 
 Let **Claude** answer questions from your Salesforce data, with limits you control. A small [Model Context Protocol](https://modelcontextprotocol.io) server in TypeScript.
 
+**📖 Step-by-step guide:** [A Safe Salesforce MCP Server for Claude: Allowlists, No Raw SOQL](https://secretagent24.com/salesforce-mcp-server-claude)
+
 > *"Which open opportunities over 50,000 close this quarter, and who owns the account?"*
 
 ## Why another one?
@@ -31,7 +33,7 @@ For development work, such as deploying metadata or running Apex tests, use Sale
 ### 1. Build
 
 ```bash
-git clone https://github.com/stepansitime/salesforce-mcp-server.git
+git clone https://github.com/secretagent24dev/salesforce-mcp-server.git
 cd salesforce-mcp-server
 npm install
 npm run build
@@ -100,5 +102,9 @@ MIT. See [LICENSE](LICENSE).
 ---
 
 Built by **[Secret Agent 24](https://secretagent24.com)**: Salesforce consulting, Agentforce and AI integrations.
+
+- 📖 Guide: [A Safe Salesforce MCP Server for Claude: Allowlists, No Raw SOQL](https://secretagent24.com/salesforce-mcp-server-claude)
+- 🛠️ Need this built for your org? [Salesforce Claude & OpenAI integration](https://secretagent24.com/salesforce-ai-integration)
+- 📚 More: [all Salesforce guides](https://secretagent24.com/guides)
 
 *Salesforce is a trademark of Salesforce, Inc. Claude is a trademark of Anthropic. This project is independent and not affiliated with these companies.*
