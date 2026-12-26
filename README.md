@@ -1,5 +1,7 @@
 # Salesforce MCP Server
 
+[![secretagent24dev/salesforce-mcp-server MCP server](https://glama.ai/mcp/servers/secretagent24dev/salesforce-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/secretagent24dev/salesforce-mcp-server)
+
 Let **Claude** answer questions from your Salesforce data, with limits you control. A small [Model Context Protocol](https://modelcontextprotocol.io) server in TypeScript.
 
 **📖 Step-by-step guide:** [A Safe Salesforce MCP Server for Claude: Allowlists, No Raw SOQL](https://secretagent24.com/salesforce-mcp-server-claude)
